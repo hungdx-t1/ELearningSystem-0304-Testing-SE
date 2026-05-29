@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="ELearning-E2E-TestSuite" verbose="1">
+    <test name="LoginTests">
+        <classes>
+            <class name="mino.dx.curseletcraft.LoginTest"/>
+            <class name="mino.dx.curseletcraft.AiQuestionGenerationTest"/>
+            <class name="mino.dx.curseletcraft.ForgotPasswordTest"/>
+            <class name="mino.dx.curseletcraft.RealtimeChatTest"/>
+            <class name="mino.dx.curseletcraft.UnauthorizedAccessTest"/>
+            <class name="mino.dx.curseletcraft.CourseCreateTest"/>
+            <class name="mino.dx.curseletcraft.LessonAddTest"/>
+            <class name="mino.dx.curseletcraft.AddStudentToClassTest"/>
+            <class name="mino.dx.curseletcraft.ManualQuestionAddTest"/>
+            <class name="mino.dx.curseletcraft.ExportGradesTest"/>
+            <class name="mino.dx.curseletcraft.GradeAssignmentTest"/>
+        </classes>
+    </test>
+    <!-- Add more tests here -->
+</suite>
